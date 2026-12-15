@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Motion Studio - Free Visual HTML Animation Editor &amp; CSS Timeline Tool</title>
+<meta name="description" content="Motion Studio is a free, single-file visual HTML animation editor. Drag, keyframe and preview CSS and JavaScript animations on a timeline, with no install and no server.">
+<meta name="keywords" content="HTML animation editor, CSS animation editor, visual animation tool, keyframe timeline, motion design, web animation, free online animation maker">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://motion-studio-editor.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Motion Studio - Free Visual HTML Animation Editor">
+<meta property="og:description" content="Edit HTML and CSS animations visually with a timeline, keyframes and live preview. Runs from a single file.">
+<meta property="og:url" content="https://motion-studio-editor.vercel.app/">
+<meta property="og:image" content="https://motion-studio-editor.vercel.app/preview/preview-1.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Motion Studio","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free visual HTML and CSS animation editor with timeline and keyframes."}</script>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="app">
+  <header id="top"></header>
+  <aside id="left" aria-label="Library"></aside>
+  <main id="center">
+    <div id="stagewrap">
+      <div id="stage">
+        <div id="overlay"></div>
+        <p id="stage-msg">Starting the sandbox</p>
+      </div>
+    </div>
+    <section id="timeline" aria-label="Timeline"></section>
+  </main>
+  <aside id="right" aria-label="Inspector"><div id="inspector"></div></aside>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="modal" hidden></div>
+<div id="drop" hidden><p>Drop HTML files to open them</p></div>
+<input id="fileIn" type="file" accept=".html,.htm,text/html" multiple hidden>
+<script>/*JS*/</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://motion-studio-editor.vercel.app/sitemap.xml
