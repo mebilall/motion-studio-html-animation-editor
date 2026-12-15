@@ -4,7 +4,7 @@
 
 **[Live demo](https://motion-studio-editor.vercel.app)**
 
-![Motion Studio HTML animation editor with timeline](preview/preview-1.png)
+![Motion Studio HTML animation editor with timeline](preview/preview-1.jpg)
 
 ## Features
 - Visual **timeline editor** for CSS animations, CSS transitions and GSAP tweens
@@ -15,7 +15,7 @@
 - 100% client side, runs from one HTML file, works offline
 
 ## Screenshots
-![Motion Studio full HD workspace](preview/preview-2.png)
+![Motion Studio full HD workspace](preview/preview-2.jpg)
 ![Motion Studio compact layout](preview/preview-3.png)
 
 ## Quick start
@@ -33,3 +33,4 @@ html animation editor, css animation editor, keyframe timeline, gsap visual edit
 
 ## License
 MIT
+
